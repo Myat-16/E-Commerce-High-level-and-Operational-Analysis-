@@ -79,12 +79,13 @@ Focus: **Promotions, Service, and Retention**
 
 ---
 
-## 📸 Dashboard Screenshots
-### Customer Insights Dashboard
-![Customer Insights Dashboard](attachments/BrGBrwtbVjFwihWdpUrf6.png)
+<img width="1432" height="802" alt="image" src="https://github.com/user-attachments/assets/89851208-ea5e-4602-bca1-39fa4a72f664" />
 
-### Operational Insights Dashboard
-![Operational Insights Dashboard](attachments/AtfAoCGXZ5mTyUx5We37Y.png)
+<img width="1434" height="813" alt="image" src="https://github.com/user-attachments/assets/6eddc46e-0323-4ce1-9fe0-d78ed8091d04" />
+
+
+
+
 
 ---
 
